@@ -1,6 +1,6 @@
 # GitHub for Android Developers
 
-This document is for Android developers who are contributing to Oboe.
+This document is for internal Android developers (Google Employees) who are contributing to Oboe.
 The process is a bit different than using "repo" and Gerritt.
 
 ## Checking out the Repository
