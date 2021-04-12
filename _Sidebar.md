@@ -7,3 +7,5 @@
   * [Samsung Mobile](DeviceQuirks_SamsungMobile)
   * [Huawei](DeviceQuirks_Huawei)
   * [Android Versions](VersionQuirks)
+* Developer Notes
+  * [GitHub for Android Developer](GithubForAndroidDevelopers)
