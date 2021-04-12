@@ -11,3 +11,7 @@ The Wiki is for docs that do not belong in the code repository.
 * [Samsung Mobile](DeviceQuirks_SamsungMobile)
 * [Huawei](DeviceQuirks_Huawei)
 * [Android Versions](VersionQuirks)
+
+## Developer Notes
+
+* [GitHub for Android Developer](GithubForAndroidDevelopers)
