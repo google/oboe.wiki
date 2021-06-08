@@ -16,6 +16,7 @@ your project name and Play Store URL.
 | [Easy Multipad JM](https://play.google.com/store/apps/details?id=com.macedo.easymultipadjm) | Drum pad with acoustic and electronic sounds | Jeferson Macedo | Based on Oboe DrumThumper |
 | [Faust](https://github.com/grame-cncm/faust) | DSP language, exports to Android | [Grame](https://www.grame.fr/) | [Oboe implementation source code](https://github.com/grame-cncm/faust/blob/master-dev/architecture/faust/audio/oboe-dsp.h) |
 | [FluidSynth](https://github.com/FluidSynth/fluidsynth) | MIDI synthesizer based on SoundFont 2 | [fluidsynth.org](http://www.fluidsynth.org) | drivers for Oboe and OpenSL ES |
+| [Gap Click](https://play.google.com/store/apps/details?id=com.sunrisingappdev.gapclick) | Drum training metronome with a gap for drummers to practice staying on the beat | Sun Rising Application Development |  |
 | [Grainstorm](https://play.google.com/store/apps/details?id=me.rocks.grainstorm) | Granular synthesizer app | The Secret Laboratory | |
 | [G-Stomper apps](https://play.google.com/store/apps/dev?id=5200192441928542082) | Mobile music production software | planet-h.com | Uses AAudio if you enable it in Settings (Setup->AUD->Audio System->AAudio). |
 | [JUCE](https://juce.com/) | Middleware framework | [ROLI](https://www.roli.com) | Oboe support enabled as experimental feature in Projucer |
