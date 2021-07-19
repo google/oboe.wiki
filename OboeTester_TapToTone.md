@@ -15,6 +15,7 @@ that you trigger a beep with your finger.
 1. Tap straight down, quickly, so that your fingernail and fingertip hit at the same time.
 1. Wait for latency report to appear. (About one second.)
 
+<img src="https://user-images.githubusercontent.com/5175913/126222185-83c7bc3e-0eb8-47e2-9d06-a4274db27e0b.jpg" width="500" >
+
 The app will display the current measurement.
 Underneath that is the minimum, average, and maximum latency measured.
-
