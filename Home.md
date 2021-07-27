@@ -4,6 +4,14 @@ The Wiki is for docs that do not belong in the code repository.
 
 [Apps Using Oboe or AAudio](AppsUsingOboe)
 
+## Tech Notes
+
+* [Buffer Terminology - Capacity, Size, Burst, Frame](TechNote_BufferTerminology)
+
+# OboeTester Instructions
+
+* [Tap-to-Tone Latency Measurement](OboeTester_TapToTone)
+
 ## Quirks and Bugs
 
 * [Pixel](DeviceQuirks_Pixel)
