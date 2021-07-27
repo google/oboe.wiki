@@ -1,0 +1,27 @@
+# Buffer Size, Capacity and Bursts
+
+In AAudio and Oboe we try to use precise terms when referring to the size of buffers.
+
+## Frame
+
+A frame is a set of samples that are played or recorded at the same time. For example, a stereo stream has two samples in a frame.
+
+## Buffer Capacity
+
+Buffer Capacity refers to the allocated size of the buffer in memory. It is determined when the stream is created and does not change.
+
+## Buffer Size
+
+BufferSize refers to the amount of the buffer that is normally used by the app. Buffer Size can be less than the Buffer Capacity but cannot be larger. The Buffer Size determines the latency associated with the buffer. It can be modified at run-time by calling:
+
+    stream->setBufferSizeInFrames(size);
+
+If the BufferSize is too low then glitches are more likely. The buffer size can be increased if the app detects glitches by calling getXRunCount().
+
+## Burst Size
+
+This refers to the maximum number of frames that are processed at one time by the underlying mixer or HAL. It determines the maximum size of numFrames for a data callback from Oboe, unless you specify a different size using setFramesPerDataCallback().
+
+The BufferSize is typically set to twice the burst size.
+
+    stream->setBufferSizeInFrames(2 * stream->getFramesPerBurst());
