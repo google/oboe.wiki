@@ -60,7 +60,8 @@ Symptoms Include:
 Solutions include:
 
 * Increase your buffer sizes, setBufferSizeInFrames().
-* Manufacturers should fix the reporting of the DSP position.
+* Manufacturers should fix the reporting of the DSP position. 
+ Generate a DSP timing profile by running the [dsp_timing.py](https://github.com/google/oboe/blob/main/apps/OboeTester/scripts/dsp_timing.py) script.
 
 ## The CPU may not be Responding Quickly enough to a Changing Workload
 
