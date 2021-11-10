@@ -13,10 +13,10 @@ The process is a bit different than using "repo" and Gerritt.
 
 Start by making a branch. I like to include the issue number in the branch name if it is a fix, for example fix-123-more-cowbell
 
-    git checkout master
+    git checkout main
     git checkout -b fix-123-more-cowbell
 
-Edit the code using Android Studio. You might want to use the [apps/OboeTester](https://github.com/google/oboe/blob/master/apps/OboeTester/docs/Build.md) project.
+Edit the code using Android Studio. You might want to use the [apps/OboeTester](https://github.com/google/oboe/blob/main/apps/OboeTester/docs/Build.md) project.
 Then submit your change for review.
 
     git status
