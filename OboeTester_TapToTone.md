@@ -1,5 +1,7 @@
 # OboeTester Tap-to-Tone
 
+[Main OboeTester Docs](https://github.com/google/oboe/tree/master/apps/OboeTester/docs)
+
 This test measures the combination of input latency plus output latency.
 
 It uses a microphone to record the sound of the user tapping on the screen. The generates a beep.
