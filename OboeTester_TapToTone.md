@@ -4,7 +4,7 @@
 
 This test measures the combination of input latency plus output latency.
 
-It uses a microphone to record the sound of the user tapping on the screen. The generates a beep.
+It uses a microphone to record the sound of the user tapping on the screen. The tap causes the app to beep.
 An audio analyzer detects the start of the tap sound and the start of the beep.
 The difference in time is the tap-tone latency.
 
