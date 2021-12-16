@@ -8,11 +8,11 @@ A frame is a set of samples that are played or recorded at the same time. For ex
 
 ## Buffer Capacity
 
-Buffer Capacity refers to the allocated size of the buffer in memory. It is determined when the stream is created and does not change.
+Buffer Capacity refers to the allocated size of the memory buffer in frames. It is determined when the stream is created and does not change.
 
 ## Buffer Size
 
-BufferSize refers to the amount of the buffer that is normally used by the app. Buffer Size can be less than the Buffer Capacity but cannot be larger. The Buffer Size determines the latency associated with the buffer. It can be modified at run-time by calling:
+BufferSize refers to the maximum number of frames that are normally used by the app. Buffer Size can be less than the Buffer Capacity but cannot be larger. The Buffer Size determines the latency associated with the buffer. It can be modified at run-time by calling:
 
     stream->setBufferSizeInFrames(size);
 
