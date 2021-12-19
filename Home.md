@@ -7,6 +7,7 @@ The Wiki is for docs that do not belong in the code repository.
 ## Tech Notes
 
 * [Buffer Terminology - Capacity, Size, Burst, Frame](TechNote_BufferTerminology)
+* [Glitches and Latency](TechNote_Glitches)
 
 # OboeTester Instructions
 
