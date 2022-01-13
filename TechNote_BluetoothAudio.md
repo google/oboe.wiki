@@ -1,16 +1,16 @@
 # Bluetooth Audio
 
-Bluetooth audio devices work differently during a phone call and listening to music. All Bluetooth audio devices should expose two endpoints, A2DP and SCO.
+Bluetooth audio devices work differently during a phone call and listening to music. Most Bluetooth audio devices expose two endpoints, A2DP and SCO.
 
 ## A2DP (Advanced Audio Distribution Profile)
 
-A2DP is a protocol supported on all Bluetooth Audio devices. This protocol is used for high quality music.
+A2DP is a protocol supported on most Bluetooth Audio devices. This protocol is used for high quality music.
 
-To achieve high quality music, Android encodes music with a codec. The headset receives this data and decodes it into PCM data. Android and all headsets must support the SBC codec. Additional codecs like aptX, AAC, and LDAC are supported on a per device basis.
+To achieve high quality music, Android encodes music with a codec. The headset receives this data and decodes it into PCM data. Android and headsets should support the SBC codec. Additional codecs like aptX, AAC, and LDAC are supported on a per device basis.
 
 ## SCO (Synchronous Connection Oriented Link) 
 
-During a voice call, SCO is used. The underlying protocols HSP/HFP are supported on all Bluetooth devices. HSP (HeadSet Profile) is used for voice communication and HFP (Hands-Free Profile) was meant to control a phone from another unit.
+During a voice call, SCO is used. The underlying protocols HSP/HFP are supported on most Bluetooth devices. HSP (HeadSet Profile) is used for voice communication and HFP (Hands-Free Profile) was meant to control a phone from another unit.
 
 Compared to A2DP, SCO has worse audio quality but lower latency.
 
