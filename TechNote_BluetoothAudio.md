@@ -35,28 +35,28 @@ mAudioManager.registerAudioDeviceCallback(new AudioDeviceCallback() {
 You can check whether an audio device is SCO from AudioDeviceInfo.
 
 ```
-    @RequiresApi(api = Build.VERSION_CODES.M)
-    private boolean isScoDevice(int deviceId) {
-        if (deviceId == 0) return false; // Unspecified
-        AudioManager audioManager = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
-        final AudioDeviceInfo[] devices;
-        devices = audioManager.getDevices(AudioManager.GET_DEVICES_ALL);
-        for (AudioDeviceInfo device : devices) {
-            if (device.getId() == deviceId) {
-                return device.getType() == AudioDeviceInfo.TYPE_BLUETOOTH_SCO;
-            }
+@RequiresApi(api = Build.VERSION_CODES.M)
+private boolean isScoDevice(int deviceId) {
+    if (deviceId == 0) return false; // Unspecified
+    AudioManager audioManager = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
+    final AudioDeviceInfo[] devices;
+    devices = audioManager.getDevices(AudioManager.GET_DEVICES_ALL);
+    for (AudioDeviceInfo device : devices) {
+        if (device.getId() == deviceId) {
+            return device.getType() == AudioDeviceInfo.TYPE_BLUETOOTH_SCO;
         }
-        return false;
     }
+    return false;
+}
 ```
 
 You can set setDeviceId() on a stream to set the audio device as SCO. Also, you need to start Bluetooth SCO in Android.
 
 ```
-    private void startBluetoothSco() {
-        AudioManager myAudioMgr = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
-        myAudioMgr.startBluetoothSco();
-    }
+private void startBluetoothSco() {
+    AudioManager myAudioMgr = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
+    myAudioMgr.startBluetoothSco();
+}
 ```
 
 Please call startBluetoothSco() and setDeviceId() at similar times. Not doing so will result in the lack of sound. See [HelloOboe](https://github.com/google/oboe/tree/main/samples/hello-oboe) for a full example of turning on a Bluetooth SCO device when the Bluetooth SCO endpoint is selected.
