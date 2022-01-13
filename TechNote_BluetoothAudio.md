@@ -16,7 +16,23 @@ Compared to A2DP, SCO has worse audio quality but lower latency.
 
 ## Enabling SCO
 
-If SCO device is currently used in an App, there could be no audio playing from the headset. The function below checks whether an Audio device's type is SCO. Likewise, you write a for loop to pick a SCO device instead of an A2DP device.
+Bluetooth audio devices default to A2DP when not in a voice call. You can add some functionality in your app to add a callback whenever a new audio device is added to see if a SCO device is added.
+
+```
+mAudioManager.registerAudioDeviceCallback(new AudioDeviceCallback() {
+    @Override
+    public void onAudioDevicesAdded(AudioDeviceInfo[] addedDevices) {
+
+        List<AudioDeviceListEntry> deviceList =
+                AudioDeviceListEntry.createListFrom(addedDevices, mDirectionType);
+        if (deviceList.size() > 0){
+            mDeviceAdapter.addAll(deviceList);
+        }
+    }
+}, null);
+```
+
+You can check whether an audio device is SCO from AudioDeviceInfo.
 
 ```
     @RequiresApi(api = Build.VERSION_CODES.M)
@@ -34,7 +50,7 @@ If SCO device is currently used in an App, there could be no audio playing from 
     }
 ```
 
-After confirming the Bluetooth device is currently a SCO device, you should start Bluetooth SCO in the OS.
+You can set setDeviceId() on a stream to set the audio device as SCO. Also, you need to start Bluetooth SCO in Android.
 
 ```
     private void startBluetoothSco() {
@@ -43,7 +59,7 @@ After confirming the Bluetooth device is currently a SCO device, you should star
     }
 ```
 
-See [HelloOboe](https://github.com/google/oboe/tree/main/samples/hello-oboe) for a full example of turning on a Bluetooth SCO device when the Bluetooth SCO endpoint is selected.
+Please call startBluetoothSco() and setDeviceId() at similar times. Not doing so will result in the lack of sound. See [HelloOboe](https://github.com/google/oboe/tree/main/samples/hello-oboe) for a full example of turning on a Bluetooth SCO device when the Bluetooth SCO endpoint is selected.
 
 ## How to reduce the latency of a headset
 
