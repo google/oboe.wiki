@@ -61,6 +61,8 @@ You can set setDeviceId() on a stream to set the audio device as SCO. Also, you 
 
 Please call startBluetoothSco() and setDeviceId() at similar times. Not doing so will result in the lack of sound. See [HelloOboe](https://github.com/google/oboe/tree/main/samples/hello-oboe) for a full example of turning on a Bluetooth SCO device when the Bluetooth SCO endpoint is selected.
 
+Remember to call stopBluetoothSco() when the headset is disconnected. By also adding an onAudioDevicesRemoved() callback to registerAudioDeviceCallback, you can figure out when this happens.
+
 ## How to reduce the latency of a headset
 
 In most cases, Android itself has a latency between 30-100 ms. Most of the latency comes from buffering on various headsets.
