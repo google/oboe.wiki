@@ -1,7 +1,10 @@
 # Oboe
 
 * [Apps Using Oboe or AAudio](AppsUsingOboe)
-* [Tech Notes](https://github.com/google/oboe/wiki/TechNote_Glitches)
+* Tech Notes
+  * [Buffer Size, Capacity and Bursts](https://github.com/google/oboe/wiki/TechNote_BufferTerminology)
+  * [Glitches and Latency](https://github.com/google/oboe/wiki/TechNote_Glitches)
+  * [Bluetooth Audio](https://github.com/google/oboe/wiki/TechNote_BluetoothAudio)
 * Quirks and Bugs
   * [Pixel](DeviceQuirks_Pixel)
   * [Samsung LSI Exynos](DeviceQuirks_SamsungExynos)
