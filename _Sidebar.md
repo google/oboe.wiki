@@ -13,3 +13,4 @@
   * [Android Versions](VersionQuirks)
 * Developer Notes
   * [GitHub for Android Developer](GithubForAndroidDevelopers)
+  * [Collecting Bug Reports](CollectingBugReports)
