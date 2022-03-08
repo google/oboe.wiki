@@ -1,7 +1,7 @@
 # GitHub for Android Developers
 
 This document is for internal Android developers (Google Employees) who are contributing to Oboe.
-The process is a bit different than using "repo" and Gerritt.
+The process is a bit different than using "repo" and Gerrit.
 
 ## Checking out the Repository
 
@@ -36,7 +36,7 @@ If you need to make changes to the PR, do not use "commit --amend" like you do w
     git add .
     git commit
 
-In the commit message, you can reference the  Issue so that it will get automatically closed.
+In the commit message, you can reference the Issue so that it will get automatically closed.
 
     Fixes #123
 
