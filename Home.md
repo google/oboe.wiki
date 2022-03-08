@@ -25,3 +25,4 @@ The Wiki is for docs that do not belong in the code repository.
 ## Developer Notes
 
 * [GitHub for Android Developer](GithubForAndroidDevelopers)
+* [Collecting Bug Reports](CollectingBugReports)
