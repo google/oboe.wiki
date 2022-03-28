@@ -20,6 +20,7 @@ The Wiki is for docs that do not belong in the code repository.
 * [Samsung LSI Exynos](DeviceQuirks_SamsungExynos)
 * [Samsung Mobile](DeviceQuirks_SamsungMobile)
 * [Huawei](DeviceQuirks_Huawei)
+* [Emulators](DeviceQuirks_Emulators)
 * [Android Versions](VersionQuirks)
 
 ## Developer Notes
