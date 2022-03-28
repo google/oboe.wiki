@@ -10,7 +10,7 @@ The Wiki is for docs that do not belong in the code repository.
 * [Glitches and Latency](TechNote_Glitches)
 * [Bluetooth Audio](TechNote_BluetoothAudio)
 
-# OboeTester Instructions
+## OboeTester Instructions
 
 * [Tap-to-Tone Latency Measurement](OboeTester_TapToTone)
 
