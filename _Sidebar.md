@@ -10,6 +10,7 @@
   * [Samsung LSI Exynos](DeviceQuirks_SamsungExynos)
   * [Samsung Mobile](DeviceQuirks_SamsungMobile)
   * [Huawei](DeviceQuirks_Huawei)
+  * [Emulators](DeviceQuirks_Emulators)
   * [Android Versions](VersionQuirks)
 * Developer Notes
   * [GitHub for Android Developer](GithubForAndroidDevelopers)
