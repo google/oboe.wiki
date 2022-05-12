@@ -2,7 +2,7 @@
 
 [Main OboeTester Docs](https://github.com/google/oboe/tree/master/apps/OboeTester/docs)
 
-This test measures the combination of input latency plus output latency.
+This test measures the combination of touch latency plus audio output latency.
 
 It uses a microphone to record the sound of the user tapping on the screen. The tap causes the app to beep.
 An audio analyzer detects the start of the tap sound and the start of the beep.
