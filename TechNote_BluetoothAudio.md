@@ -68,3 +68,11 @@ Remember to call stopBluetoothSco() when the headset is disconnected. By also ad
 In most cases, Android itself has a latency between 30-100 ms. Most of the latency comes from buffering on various headsets.
 
 If a specific headset has a high latency, try changing the Bluetooth Audio Codec in developer settings. Also, try toggling "Disable Bluetooth A2DP hardware offload".
+
+## My Bluetooth headset is glitching
+
+A2DP uses a variety of codecs including SBC, AAC, aptX, aptX HD, and LDAC. This allows raw PCM data to be compressed into less data for better audio quality.
+
+Some Android phones implement Bluetooth A2DP offloading. This allows the encoding to be done on a phone specific DSP.
+
+If there are Bluetooth glitches for a specific device, try switching the codec or disabling A2DP offloading in the [developer settings](https://developer.android.com/studio/debug/dev-options).
