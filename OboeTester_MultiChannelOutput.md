@@ -12,8 +12,7 @@ Here are instructions for testing with the Vantec Audio Adapter, which is inexpe
 
 [https://vantecusa.com/products_detail.php?p_id=155](https://www.google.com/url?q=https://vantecusa.com/products_detail.php?p_id%3D155&sa=D&source=buganizer&usg=AOvVaw3M-NlqU0zitshDOQ6jIY2Q)
 
-1) Install OboeTester from Play Store
-   https://play.google.com/store/apps/details?id=com.mobileer.oboetester
+1) Install OboeTester from the [Play Store](https://play.google.com/store/apps/details?id=com.mobileer.oboetester)
 2) Launch OboeTester
 3) Connect the Vantec device to the phone using a USB B-A cable with an OTG adapter.
 4) Press TEST OUTPUT
