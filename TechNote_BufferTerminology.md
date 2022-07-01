@@ -2,6 +2,10 @@
 
 In AAudio and Oboe we try to use precise terms when referring to the size of buffers.
 
+## Sample
+
+A single PCM value representing the amplitude of a signal at an instant of time.
+
 ## Frame
 
 A frame is a set of samples that are played or recorded at the same time. For example, a stereo stream has two samples in a frame.
