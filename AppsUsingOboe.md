@@ -23,6 +23,7 @@ your project name and Play Store URL.
 | [Gap Click](https://play.google.com/store/apps/details?id=com.sunrisingappdev.gapclick) | Drum training metronome with a gap for drummers to practice staying on the beat | Sun Rising Application Development |  |
 | [Grainstorm](https://play.google.com/store/apps/details?id=me.rocks.grainstorm) | Granular synthesizer app | The Secret Laboratory | |
 | [G-Stomper apps](https://play.google.com/store/apps/dev?id=5200192441928542082) | Mobile music production software | planet-h.com | Uses AAudio if you enable it in Settings (Setup->AUD->Audio System->AAudio). |
+| [hXarp](https://play.google.com/store/apps/details?id=com.gaerner.hxarp) | Touchscreen musical instrument with pitch bends and vibratos | Felix Gärner | | 
 | [JUCE](https://juce.com/) | Middleware framework | [ROLI](https://www.roli.com) | Oboe support enabled as experimental feature in Projucer |
 | [ktnes](https://github.com/felipecsl/ktnes) | A NES emulator implemented in Kotlin using multiplatform support and Kotlin/Native. | Felipe Lima | | 
 | [Les Talens Lyriques apps](https://play.google.com/store/apps/developer?id=Les+Talens+Lyriques) | Music education apps | Les Talens Lyriques |  Stream opened with 44100 Hz so it will not get an MMAP stream on Pixel |
