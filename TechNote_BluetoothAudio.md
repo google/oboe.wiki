@@ -63,6 +63,27 @@ Please call startBluetoothSco() and setDeviceId() at similar times. Not doing so
 
 Remember to call stopBluetoothSco() when the headset is disconnected. By also adding an onAudioDevicesRemoved() callback to registerAudioDeviceCallback, you can figure out when this happens.
 
+## Alternate method of enabling SCO headset.
+
+From startBluetoothSco() and stopBluetoothSco() will be deprecated soon. The alternate method is calling setCommunicationDevice() and clearCommunicationDevice() introduced in S. Below is a snippet calling setCommuicationDevice() with a device id. Please call isScoDevice() first because setCommuicationDevice() will throw if the device type is not a communication device.
+
+```
+@RequiresApi(api = Build.VERSION_CODES.S)
+private void setCommunicationDevice(int deviceId) {
+    AudioManager audioManager = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
+    final AudioDeviceInfo[] devices;
+    devices = audioManager.getDevices(AudioManager.GET_DEVICES_OUTPUTS);
+    for (AudioDeviceInfo device : devices) {
+        if (device.getId() == deviceId) {
+            audioManager.setCommunicationDevice(device);
+            return;
+        }
+    }
+}
+```
+
+Similar to setBluetoothSco(), you should clear the communication device when something else is in use. That function is clearCommunicationDevice(). The [HelloOboe](https://github.com/google/oboe/tree/main/samples/hello-oboe) example also covers setCommunicationDevice() and clearCommunicationDevice().
+
 ## How to reduce the latency of a headset
 
 In most cases, Android itself has a latency between 30-100 ms. Most of the latency comes from buffering on various headsets.
