@@ -28,6 +28,7 @@ your project name and Play Store URL.
 | [ktnes](https://github.com/felipecsl/ktnes) | A NES emulator implemented in Kotlin using multiplatform support and Kotlin/Native. | Felipe Lima | | 
 | [Les Talens Lyriques apps](https://play.google.com/store/apps/developer?id=Les+Talens+Lyriques) | Music education apps | Les Talens Lyriques |  Stream opened with 44100 Hz so it will not get an MMAP stream on Pixel |
 | [libGDX Oboe](https://github.com/barsoosayque/libgdx-oboe) | Middleware | barsoosayque |  Libgdx audio replacement for Android built on top of Oboe. |
+| [Linphone](https://github.com/BelledonneCommunications/linphone-android) | Open source softphone for voice and video over IP calling and instant messaging | Belledonne Communications | uses AAudio directly but Oboe support can be enabled during SDK build (using cmake -DENABLE_OBOE=ON) | 
 | [LiTr](https://github.com/linkedin/LiTr) | Middleware | LinkedIn |  Lightweight hardware accelerated video/audio transcoder for Android. |
 | [Loopy Audio Looper 2](https://play.google.com/store/apps/details?id=com.michaelpohl.loopyplayer2) | Audio looper | Michael Pohl | |
 | [Koala Sampler](https://play.google.com/store/apps/details?id=com.elf.koalasampler) | Koala is the ultimate pocket-sized sampler. Record anything with your phone's mic instantly. Use Koala to create beats with those samples, add effects and create a track! | elf audio |
