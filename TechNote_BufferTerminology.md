@@ -29,3 +29,17 @@ This refers to the maximum number of frames that are processed at one time by th
 The BufferSize is typically set to twice the burst size.
 
     stream->setBufferSizeInFrames(2 * stream->getFramesPerBurst());
+
+## Confusing Terminology in Java AudioTrack API
+
+The Java Audio APIs use these terms inconsistently.
+
+This code actually queries the **burst size** that will probably be used by AudioTrack in low latency mode. The value can be used for the default burst size for OpenSL ES.
+
+    AudioManager.getProperty(AudioManager.PROPERTY_OUTPUT_FRAMES_PER_BUFFER); // actually the "burst size"
+
+This sets the requested **buffer capacity** for an AudioTrack. I recommend not calling this method.
+It is often better to just let Android figure out the optimal capacity.
+
+    AudioTrack.Builder.setBufferSizeInBytes(int); // actually the "capacity"
+
