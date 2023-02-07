@@ -43,3 +43,7 @@ It is often better to just let Android figure out the optimal capacity.
 
     AudioTrack.Builder.setBufferSizeInBytes(int); // actually the "capacity"
 
+AudioTrack.[setBufferSizeInFrames()](https://developer.android.com/reference/android/media/AudioTrack#setBufferSizeInFrames(int)) sets the actual dynamic Buffer Size in a way that is similar to AAudio and Oboe.
+
+    AudioTrack.setBufferSizeInFrames(int);
+
