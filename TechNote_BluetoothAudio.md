@@ -14,7 +14,7 @@ During a voice call, SCO is used. The underlying protocols HSP/HFP are supported
 
 Compared to A2DP, SCO has worse audio quality but lower latency.
 
-## Enabling SCO
+## Old Method of enabling SCO
 
 Bluetooth audio devices default to A2DP when not in a voice call. You can add some functionality in your app to add a callback whenever a new audio device is added to see if a SCO device is added.
 
@@ -63,9 +63,9 @@ Please call startBluetoothSco() and setDeviceId() at similar times. Not doing so
 
 Remember to call stopBluetoothSco() when the headset is disconnected. By also adding an onAudioDevicesRemoved() callback to registerAudioDeviceCallback, you can figure out when this happens.
 
-## Alternate method of enabling SCO headset.
+## New method of enabling SCO headset.
 
-From startBluetoothSco() and stopBluetoothSco() is deprecated. The alternate method is calling setCommunicationDevice() and clearCommunicationDevice() introduced in S. Below is a snippet calling setCommuicationDevice() with a device id. Please call isScoDevice() first because setCommuicationDevice() will throw if the device type is not a communication device.
+startBluetoothSco() and stopBluetoothSco() is recently deprecated. The alternate method is calling setCommunicationDevice() and clearCommunicationDevice() introduced in S. Below is a snippet calling setCommuicationDevice() with a device id. Please call isScoDevice() first because setCommuicationDevice() will throw if the device type is not a communication device.
 
 ```
 @RequiresApi(api = Build.VERSION_CODES.S)
