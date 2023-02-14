@@ -65,7 +65,7 @@ Remember to call stopBluetoothSco() when the headset is disconnected. By also ad
 
 ## Alternate method of enabling SCO headset.
 
-From startBluetoothSco() and stopBluetoothSco() will be deprecated soon. The alternate method is calling setCommunicationDevice() and clearCommunicationDevice() introduced in S. Below is a snippet calling setCommuicationDevice() with a device id. Please call isScoDevice() first because setCommuicationDevice() will throw if the device type is not a communication device.
+From startBluetoothSco() and stopBluetoothSco() is deprecated. The alternate method is calling setCommunicationDevice() and clearCommunicationDevice() introduced in S. Below is a snippet calling setCommuicationDevice() with a device id. Please call isScoDevice() first because setCommuicationDevice() will throw if the device type is not a communication device.
 
 ```
 @RequiresApi(api = Build.VERSION_CODES.S)
