@@ -9,6 +9,9 @@ The Wiki is for docs that do not belong in the code repository.
 * [Buffer Terminology - Capacity, Size, Burst, Frame](TechNote_BufferTerminology)
 * [Glitches and Latency](TechNote_Glitches)
 * [Bluetooth Audio](TechNote_BluetoothAudio)
+* [Using Audio Effects with Oboe](TechNote_Effects)
+* [Disconnected Streams](TechNote_Disconnect)
+* [Assert in releaseBuffer()](TechNote_ReleaseBuffer)
 
 ## OboeTester Instructions
 
