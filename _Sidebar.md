@@ -5,6 +5,9 @@
   * [Buffer Size, Capacity and Bursts](https://github.com/google/oboe/wiki/TechNote_BufferTerminology)
   * [Glitches and Latency](https://github.com/google/oboe/wiki/TechNote_Glitches)
   * [Bluetooth Audio](https://github.com/google/oboe/wiki/TechNote_BluetoothAudio)
+  * [Using Audio Effects with Oboe](https://github.com/google/oboe/wiki/TechNote_Effects)
+  * [Disconnected Streams](https://github.com/google/oboe/wiki/TechNote_Disconnect)
+  * [Assert in releaseBuffer()](https://github.com/google/oboe/wiki/TechNote_ReleaseBuffer)
 * Quirks and Bugs
   * [Pixel](DeviceQuirks_Pixel)
   * [Samsung LSI Exynos](DeviceQuirks_SamsungExynos)
