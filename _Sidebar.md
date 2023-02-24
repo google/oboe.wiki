@@ -8,6 +8,8 @@
   * [Using Audio Effects with Oboe](https://github.com/google/oboe/wiki/TechNote_Effects)
   * [Disconnected Streams](https://github.com/google/oboe/wiki/TechNote_Disconnect)
   * [Assert in releaseBuffer()](https://github.com/google/oboe/wiki/TechNote_ReleaseBuffer)
+* OboeTester Instructions
+  * [Tap-to-Tone Latency Measurement](OboeTester_TapToTone)
 * Quirks and Bugs
   * [Pixel](DeviceQuirks_Pixel)
   * [Samsung LSI Exynos](DeviceQuirks_SamsungExynos)
