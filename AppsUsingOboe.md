@@ -17,6 +17,7 @@ your project name and Play Store URL.
 | [CSound for Android](https://play.google.com/store/apps/details?id=com.csounds.Csound6) | Audio synthesis app, using CSound framework | Irreducible Productions | [Oboe implementation source code](https://github.com/gogins/csound-extended/blob/develop/CsoundForAndroid/CsoundAndroid/jni/csound_oboe.hpp) |
 | [DRC - Polyphonic Synthesizer](https://play.google.com/store/apps/details?id=com.imaginando.drc) | Virtual analog polyphonic synthesizer | Imaginando Lda | |
 | [DrumKnee 3D Drums - Drum Set](https://play.google.com/store/apps/details?id=com.ribeirop.drumknee) | Drum set with additional bass from foot | Paulo R Ribeiro | |
+| [Drum Machine](https://play.google.com/store/apps/details?id=prabin.timsina.drummachine) | Drum pad | Prabin Timsina | |
 | [Easy Multipad JM](https://play.google.com/store/apps/details?id=com.macedo.easymultipadjm) | Drum pad with acoustic and electronic sounds | Jeferson Macedo | Based on Oboe DrumThumper |
 | [Faust](https://github.com/grame-cncm/faust) | DSP language, exports to Android | [Grame](https://www.grame.fr/) | [Oboe implementation source code](https://github.com/grame-cncm/faust/blob/master-dev/architecture/faust/audio/oboe-dsp.h) |
 | [FluidSynth](https://github.com/FluidSynth/fluidsynth) | MIDI synthesizer based on SoundFont 2 | [fluidsynth.org](http://www.fluidsynth.org) | drivers for Oboe and OpenSL ES |
@@ -33,6 +34,7 @@ your project name and Play Store URL.
 | [Loopy Audio Looper 2](https://play.google.com/store/apps/details?id=com.michaelpohl.loopyplayer2) | Audio looper | Michael Pohl | |
 | [Koala Sampler](https://play.google.com/store/apps/details?id=com.elf.koalasampler) | Koala is the ultimate pocket-sized sampler. Record anything with your phone's mic instantly. Use Koala to create beats with those samples, add effects and create a track! | elf audio |
 | [MEGA DRUM - Virtual Drum](https://play.google.com/store/apps/details?id=com.oliveiralabs.megadrum) | Drum kit simulator | Oliveira Labs | |
+| [Metronome](https://play.google.com/store/apps/details?id=prabin.timsina.metronome.prod) | Metronome | Prabin Timsina | |
 | [Mini Piano Lite](https://play.google.com/store/apps/details?id=umito.android.minipiano) | Piano keyboard | Umito | |
 | [Mini Tunes](https://play.google.com/store/apps/details?id=com.minitunes) | Microtonal Synthesizer for Android | Fade Apps | Oboe implemented in version 2.0 |
 | [Modern Metronome](https://play.google.com/store/apps/details?id=com.metroapps.modernmetronome) | Free customizable metronome. | MetroApps | Using Oboe |
