@@ -12,6 +12,7 @@ The Wiki is for docs that do not belong in the code repository.
 * [Using Audio Effects with Oboe](TechNote_Effects)
 * [Disconnected Streams](TechNote_Disconnect)
 * [Assert in releaseBuffer()](TechNote_ReleaseBuffer)
+* [Crash during callback after routing](https://github.com/google/oboe/wiki/CrashUAF_ObtainReleaseBuffer)
 
 ## OboeTester Instructions
 
