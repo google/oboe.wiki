@@ -8,6 +8,7 @@
   * [Using Audio Effects with Oboe](https://github.com/google/oboe/wiki/TechNote_Effects)
   * [Disconnected Streams](https://github.com/google/oboe/wiki/TechNote_Disconnect)
   * [Assert in releaseBuffer()](https://github.com/google/oboe/wiki/TechNote_ReleaseBuffer)
+  * [Crash during callback after routing](https://github.com/google/oboe/wiki/CrashUAF_ObtainReleaseBuffer)
 * OboeTester Instructions
   * [Tap-to-Tone Latency Measurement](OboeTester_TapToTone)
 * Quirks and Bugs
