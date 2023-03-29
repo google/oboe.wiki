@@ -2,6 +2,8 @@ In March 2023 we discovered a bug in AudioTrack, [b/274815060](http://b/27481506
 
 It can cause an intermittent crash in a data callback due to accessing memory after it has been freed.
 
+See [#1763](https://github.com/google/oboe/issues/1763)
+
 ## Signature
 
 This crash has the following characteristics:
@@ -9,7 +11,7 @@ This crash has the following characteristics:
 * Legacy stream, not MMAP
 * crash happens before stream is closed
 * audio routing changed between devices that run on different HALs, eg. Bluetooth to speaker
-* Log probably has: "AudioTrack: restoreTrack_l(*): dead IAudioTrack"
+* Full bugreport log probably has: "AudioTrack: restoreTrack_l(*): dead IAudioTrack"
 * Crash stack trace contains: "AudioTrack::processAudioBuffer()"
 
 ## Workarounds
