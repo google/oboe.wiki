@@ -11,7 +11,9 @@ The app should then be notified in one of two ways.
 It will launch a thread, which will call onErrorBeforeClose().
 Then it stops and closes the stream.
 Then onErrorAfterClose() will be called.
-An app may choose to reopen a stream in the onErrorAfterClose() method.
+**An app may choose to reopen and start a new stream in the onErrorAfterClose() method.**
+The onErrorAfterClose() method is called in a thread that is created by Oboe in AudioStreamAAudio::internalErrorCallback().
+So the app does not need to create another thread.
 
 2) If an app is using read()/write() calls then they will return an error when a disconnect occurs.
 The app should then stop() and close() the stream.
