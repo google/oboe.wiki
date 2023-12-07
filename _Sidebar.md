@@ -11,6 +11,8 @@
   * [Crash during callback after routing](https://github.com/google/oboe/wiki/CrashUAF_ObtainReleaseBuffer)
 * OboeTester Instructions
   * [Tap-to-Tone Latency Measurement](OboeTester_TapToTone)
+  * [Multi-channel Output](OboeTester_MultiChannelOutput)
+  * [Dynamic CPU Load](OboeTester_DynamicCpuLoad)
 * Quirks and Bugs
   * [Pixel](DeviceQuirks_Pixel)
   * [Samsung LSI Exynos](DeviceQuirks_SamsungExynos)
