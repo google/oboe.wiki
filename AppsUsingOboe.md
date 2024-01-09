@@ -16,7 +16,7 @@ your project name and Play Store URL.
 | [Best Piano](https://play.google.com/store/apps/details?id=com.netigen.piano) | Piano tutor app  | Netigen | Stream is opened with 44100 Hz so it will not get an MMAP stream on Pixel |
 | [CSound for Android](https://play.google.com/store/apps/details?id=com.csounds.Csound6) | Audio synthesis app, using CSound framework | Irreducible Productions | [Oboe implementation source code](https://github.com/gogins/csound-extended/blob/develop/CsoundForAndroid/CsoundAndroid/jni/csound_oboe.hpp) |
 | [DRC - Polyphonic Synthesizer](https://play.google.com/store/apps/details?id=com.imaginando.drc) | Virtual analog polyphonic synthesizer | Imaginando Lda | |
-| [Drum Loops & Metronome](https://play.google.com/store/apps/details?id=com.learntomaster.dlmf) | Various drum loops with a metronome | Learn To Master | [Pro Version](https://play.google.com/store/apps/details?id=com.learntomaster.dlmp) |
+| Drum Loops & Metronome [Free](https://play.google.com/store/apps/details?id=com.learntomaster.dlmf), [Pro](https://play.google.com/store/apps/details?id=com.learntomaster.dlmp) | Various drum loops with a metronome | Learn To Master | |
 | [Drum Machine](https://play.google.com/store/apps/details?id=prabin.timsina.drummachine) | Drum pad | Prabin Timsina | |
 | [DrumKnee 3D Drums - Drum Set](https://play.google.com/store/apps/details?id=com.ribeirop.drumknee) | Drum set with additional bass from foot | Paulo R Ribeiro | |
 | [Easy Multipad JM](https://play.google.com/store/apps/details?id=com.macedo.easymultipadjm) | Drum pad with acoustic and electronic sounds | Jeferson Macedo | Based on Oboe DrumThumper |
@@ -28,7 +28,7 @@ your project name and Play Store URL.
 | [hXarp](https://play.google.com/store/apps/details?id=com.gaerner.hxarp) | Touchscreen musical instrument with pitch bends and vibratos | Felix Gärner | | 
 | [JUCE](https://juce.com/) | Middleware framework | [ROLI](https://www.roli.com) | Oboe support enabled as experimental feature in Projucer |
 | [ktnes](https://github.com/felipecsl/ktnes) | A NES emulator implemented in Kotlin using multiplatform support and Kotlin/Native. | Felipe Lima | |
-| [Learn Drums - Drum Kit Beats](https://play.google.com/store/apps/details?id=com.learntomaster.df) | Drum kit with drum loops. | Learn To Master | [Pro Version](https://play.google.com/store/apps/details?id=com.learntomaster.dp) |
+| Learn Drums - Drum Kit Beats [Free](https://play.google.com/store/apps/details?id=com.learntomaster.df), [Pro](https://play.google.com/store/apps/details?id=com.learntomaster.dp) | Drum kit with drum loops. | Learn To Master | |
 | [Les Talens Lyriques apps](https://play.google.com/store/apps/developer?id=Les+Talens+Lyriques) | Music education apps | Les Talens Lyriques |  Stream opened with 44100 Hz so it will not get an MMAP stream on Pixel |
 | [libGDX Oboe](https://github.com/barsoosayque/libgdx-oboe) | Middleware | barsoosayque |  Libgdx audio replacement for Android built on top of Oboe. |
 | [Linphone](https://github.com/BelledonneCommunications/linphone-android) | Open source softphone for voice and video over IP calling and instant messaging | Belledonne Communications | uses AAudio directly but Oboe support can be enabled during SDK build (using cmake -DENABLE_OBOE=ON) | 
