@@ -8,6 +8,7 @@ your project name and Play Store URL.
 | Name | Description | Publisher | Notes |
 |:--|:--|:--|:--|
 | [4Beats](https://play.google.com/store/apps/details?id=com.fourbeats) | Easy song creation tool | Code sign | 44100 Hz so no MMAP |
+| [Amp Rack Guitar Effects Pedal](https://play.google.com/store/apps/details?id=com.shajikhan.ladspa.amprack) | Audio Effects Processor, Tuner and MP3 Recorder | Acoustix Audio Engineering | |
 | [Audio Evolution Mobile Studio](https://play.google.com/store/apps/details?id=com.extreamsd.aemobile) | Digital Audio Workstation app | eXtream Software Development | Oboe implemented in version 4.9.8.1 |
 | [AudioLab - Audio Editor Recorder & Ringtone Maker](https://play.google.com/store/apps/details?id=com.hitrolab.audioeditor) | THE ONLY AUDIO EDITOR APP YOU WILL EVER NEED | HitroLab | Using Oboe in AudioLab Karaoke offline feature to record audio with the lowest latency |
 | [AudioSerial](https://davidawehr.com/blog/audioserial/) | Serial communication via audio | David Wehr | blog and source code |
@@ -46,8 +47,9 @@ your project name and Play Store URL.
 | [Padmaster: Music & Beat Maker](https://play.google.com/store/apps/details?id=app.loopad.loopad) | Music and beat maker | LoopersClub | |
 | [Piano Synth](https://play.google.com/store/apps/details?id=com.flexbyte.pianosynth) | Music FM synthesizer | Flexbyte Software | |
 | [Pinoy Piano](https://play.google.com/store/apps/details?id=kheldiente.midien.pinoypiano) | Piano rhythm game. Play and Listen to your favorite Filipino songs. | Michael Diente | |
-| [Pocket Shruti Box: Carnatic Tambura](https://play.google.com/store/apps/details?id=org.kuyil.shrutibox) | High quality Tambura accompaniment for carnatic musicians and students | [Kuyil Carnatic Apps](https://kuyil.org/) |
-| [Quieter Calm](https://play.google.com/store/apps/details?id=quieter.app.calm) | Calming soundscapes and visuals | [Quieter](https://quieter.net/calm/) |
+| [Pocket Shruti Box: Carnatic Tambura](https://play.google.com/store/apps/details?id=org.kuyil.shrutibox) | High quality Tambura accompaniment for carnatic musicians and students | [Kuyil Carnatic Apps](https://kuyil.org/) | |
+| [Polaris - Pocket Music Maker](https://play.google.com/store/apps/details?id=com.meteaure.app.polaris) | Music production app | Meteaure Studios | |
+| [Quieter Calm](https://play.google.com/store/apps/details?id=quieter.app.calm) | Calming soundscapes and visuals | [Quieter](https://quieter.net/calm/) | |
 | [RemixLive](https://www.mixvibes.com/remixlive-remix-app/) | Loop sequences, create beats | [Mixvibes](https://www.mixvibes.com/) | using Oboe |
 | [Sequence Groovebox](https://play.google.com/store/apps/details?id=co.seqvence.seqvence2.pad.free) | Make beats, bass lines and melodies using powerful synthesizer and punchy drum machine. | Sequence Software | |
 | [Sound Amplifier](https://play.google.com/store/apps/details?id=com.google.android.accessibility.soundamplifier) | Hearing assistant | Google | Enable through Settings > Accessability |
