@@ -4,6 +4,7 @@
 * Tech Notes
   * [Buffer Size, Capacity and Bursts](https://github.com/google/oboe/wiki/TechNote_BufferTerminology)
   * [Glitches and Latency](https://github.com/google/oboe/wiki/TechNote_Glitches)
+  * [How to Avoid Crashes](TechNote_HowToAvoidCrashes)
   * [Bluetooth Audio](https://github.com/google/oboe/wiki/TechNote_BluetoothAudio)
   * [Using Audio Effects with Oboe](https://github.com/google/oboe/wiki/TechNote_Effects)
   * [Disconnected Streams](https://github.com/google/oboe/wiki/TechNote_Disconnect)
