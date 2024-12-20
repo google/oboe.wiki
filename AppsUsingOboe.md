@@ -51,6 +51,7 @@ your project name and Play Store URL.
 | [Polaris - Pocket Music Maker](https://play.google.com/store/apps/details?id=com.meteaure.app.polaris) | Music production app | Meteaure Studios | |
 | [Quieter Calm](https://play.google.com/store/apps/details?id=quieter.app.calm) | Calming soundscapes and visuals | [Quieter](https://quieter.net/calm/) | |
 | [RemixLive](https://www.mixvibes.com/remixlive-remix-app/) | Loop sequences, create beats | [Mixvibes](https://www.mixvibes.com/) | using Oboe |
+| [Rust Bindings for Oboe](https://github.com/katyo/oboe-rs) | Rust crate and a demo app | [Katyo Phoenix](https://github.com/katyo/) | using Oboe |
 | [Sequence Groovebox](https://play.google.com/store/apps/details?id=co.seqvence.seqvence2.pad.free) | Make beats, bass lines and melodies using powerful synthesizer and punchy drum machine. | Sequence Software | |
 | [Sound Amplifier](https://play.google.com/store/apps/details?id=com.google.android.accessibility.soundamplifier) | Hearing assistant | Google | Enable through Settings > Accessability |
 | [SoundCloud](https://play.google.com/store/apps/details?id=com.soundcloud.android) | Music streaming app | SoundCloud | They [wrote an article](https://developers.soundcloud.com/blog/soundcloud-is-playing-the-oboe) about the integration |
