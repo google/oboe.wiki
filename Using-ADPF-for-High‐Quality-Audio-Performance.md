@@ -1,5 +1,3 @@
-# Using ADPF for High-Quality Audio Performance
-
 The **Android Dynamic Performance Framework (ADPF)** allows your app to give performance hints to the Android system. For real-time audio, this is a powerful tool for preventing audio glitches (underruns or "xruns"). When the system knows your audio callback needs more CPU power, it can boost CPU frequencies and schedule your thread more favorably to meet its deadline. 🚀
 
 The `AdpfWrapper.h` class in Oboe provides a simple, high-level interface to the ADPF `performance_hint.h` NDK API, making it easy to integrate into your Oboe app.
