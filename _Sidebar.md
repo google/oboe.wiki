@@ -11,7 +11,7 @@
   * [Assert in releaseBuffer()](https://github.com/google/oboe/wiki/TechNote_ReleaseBuffer)
   * [Crash during callback after routing](https://github.com/google/oboe/wiki/CrashUAF_ObtainReleaseBuffer)
   * [Using ADPF for High‐Quality Audio Performance](https://github.com/google/oboe/wiki/Using-ADPF-for-High%E2%80%90Quality-Audio-Performance)
-  * [Using FullDuplexStream for Synchronized IO](https://github.com/google/oboe/wiki/Using-FullDuplexStream-for-Synchronized-I-O)
+  * [Using FullDuplexStream for Synchronized IO](https://github.com/google/oboe/wiki/Using-FullDuplexStream-for-Synchronized-IO)
 * OboeTester Instructions
   * [Tap-to-Tone Latency Measurement](OboeTester_TapToTone)
   * [Multi-channel Output](OboeTester_MultiChannelOutput)
