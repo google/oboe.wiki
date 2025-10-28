@@ -114,9 +114,9 @@ void MyAudioEngine::addReverbEffect() {
 }
 ```
 
-### Hinting at Future Workload Changes (API 36+)
+### Hinting at Future Workload Changes (API level 36+)
 
-On Android 15 (API 36) and higher, you can use more specific hints to describe upcoming changes to the workload. This is more expressive than just reporting a longer duration. For audio, you will almost always be hinting for the **CPU**.
+On Android 16 (API level 36) and higher, you can use more specific hints to describe upcoming changes to the workload. This is more expressive than just reporting a longer duration. For audio, you will almost always be hinting for the **CPU**.
 
 * `notifyWorkloadIncrease()`: Call this right before a **sustained increase** in workload (e.g., adding more voices to a synthesizer).
 * `notifyWorkloadReset()`: Call this when the workload is about to change unpredictably (e.g., loading a completely new song or patch). This tells ADPF to discard its historical data and learn the new workload from scratch.
