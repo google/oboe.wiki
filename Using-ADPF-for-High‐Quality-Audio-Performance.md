@@ -77,6 +77,24 @@ oboe::DataCallbackResult MyAudioEngine::onAudioReady(
 }
 ```
 
+Below is the code for `AdpfWrapper.onEndCallback()`. Notice how reportActualDuration() is called for the callback. This is what lets ADPF and the system know about how long your workload actually took.
+
+```cpp
+void AdpfWrapper::onEndCallback(double durationScaler) {
+    if (isOpen()) {
+        int64_t endCallbackNanos = oboe::AudioClock::getNanoseconds();
+        int64_t actualDurationNanos = endCallbackNanos - mBeginCallbackNanos;
+        int64_t scaledDurationNanos = static_cast<int64_t>(actualDurationNanos * durationScaler);
+        reportActualDuration(scaledDurationNanos);
+        // When the workload is non-zero, update the conversion factor from workload
+        // units to nanoseconds duration.
+        if (mPreviousWorkload > 0) {
+            mNanosPerWorkloadUnit = ((double) scaledDurationNanos) / mPreviousWorkload;
+        }
+    }
+}
+```
+
 ### 4. Close the Session When the Stream Stops
 
 To release system resources, close the ADPF session when your stream is no longer active. A good place for this is in `onAudioStreamStopped`.
@@ -116,6 +134,8 @@ void MyAudioEngine::addReverbEffect() {
 
 ### Hinting at Future Workload Changes (API level 36+)
 
+Proactively reporting workload changes by calling reportActualDuration() with an longer duration above can lead to mistakes if you are not careful.
+
 On Android 16 (API level 36) and higher, you can use more specific hints to describe upcoming changes to the workload. This is more expressive than just reporting a longer duration. For audio, you will almost always be hinting for the **CPU**.
 
 * `notifyWorkloadIncrease()`: Call this right before a **sustained increase** in workload (e.g., adding more voices to a synthesizer).
@@ -131,6 +151,8 @@ mSynth.addVoice();
 mAdpfWrapper.notifyWorkloadReset(true /* cpu */, false /* gpu */, "load_preset");
 mSynth.loadPreset("monster_bass");
 ```
+
+Thus, for Android 36+, we prefer that apps do not call `mAdpfWrapper.reportActualDuration()` directly. They should just use `mAdpfWrapper.onEndCallback()` and the new `notifyWorkloadIncrease()`/`notifyWorkloadReset()`/`notifyWorkloadSpike()` APIs.
 
 ### Using a `durationScaler`
 
