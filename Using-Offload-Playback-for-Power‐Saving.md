@@ -205,7 +205,7 @@ Oboe provides a few extra functions for fine-tuning offload streams:
 *   `setOffloadDelayPadding(int32_t delayInFrames, int32_t paddingInFrames)`: Sets the delay and padding of the decoded audio stream. This is only used for compressed offload to achieve gapless playback.
 *   `getOffloadDelay()`: Returns the server-side buffer delay in frames. Only used for compressed offload.
 *   `getOffloadPadding()`: Returns the number of padding frames at the end of a stream. Only used for compressed offload.
-*   `flushFromFrame(FlushFromAccuracy accuracy, int64_t positionInFrames)`: This function is used to discard buffered data in response to a user action, such as pausing or seeking. It allows you to specify a frame position from which to flush, ensuring that playback can resume smoothly from a new point without playing stale, buffered audio. It is not a substitute for seeking in the data source itself.
+*   `flushFromFrame(FlushFromAccuracy accuracy, int64_t positionInFrames)`: This function is used to discard buffered data in response to a user action, such as changing effects or playlists. It allows you to specify a frame position from which to flush, ensuring that playback can resume smoothly from a new point without playing stale, buffered audio. It is not a substitute for seeking in the data source itself.
 
 ---
 
