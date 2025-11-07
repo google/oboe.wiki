@@ -1,17 +1,17 @@
 Oboe provides access to Android's PCM offload capabilities, a powerful feature for saving battery life during long-running audio playback. When a stream is "offloaded," the audio decoding and playback are delegated to dedicated hardware, allowing the main application processor to sleep. 😴🔋
 
-This is ideal for music players, podcast apps, or any application that plays back long-form audio content without requiring real-time effects processing.
+This is ideal for music players, podcast apps, or any application that plays back long-form audio content. Offload playback can also support hardware audio effects if an offload version is provided by the device.
 
 ---
 
 ## How It Works
 
-Offload playback works by sending large chunks of PCM audio data to a hardware-accelerated playback path. Oboe abstracts the underlying AAudio implementation to make this easy to use.
+Offload playback works by sending large chunks of audio data to a dedicated hardware path for playback. Oboe abstracts the underlying AAudio implementation to make this easy to use.
 
 The key components are:
 *   **`PerformanceMode::PowerSavingOffloaded`**: This tells Oboe you want to use an offloaded stream.
 *   **Data Transfer**: You can provide audio data via a callback (`AudioStreamPartialDataCallback` is recommended) or by using blocking `write()`.
-*   **End of Stream Notification**: You must signal to the framework when you have finished writing all the data for a track.
+*   **End of Stream Notification**: You can optionally signal to the framework when you have finished writing data for a track. This is required to receive a presentation callback when all written data has been played.
 *   **Presentation Callback**: A callback notifies you when the hardware has finished playing all the buffered data, allowing you to chain tracks or release resources.
 
 ---
@@ -31,13 +31,13 @@ When building your stream, the most important step is to set the performance mod
 oboe::AudioStreamBuilder builder;
 builder.setDirection(oboe::Direction::Output)
        ->setPerformanceMode(oboe::PerformanceMode::PowerSavingOffloaded)
-       ->setSharingMode(oboe::SharingMode::Shared) // Offload is always shared
+       ->setSharingMode(oboe::SharingMode::Exclusive) // Offload is always exclusive
        ->setSampleRate(44100)
        ->setChannelMask(oboe::ChannelMask::Stereo)
        ->setFormat(oboe::AudioFormat::I16); // Or I24, I32, Float, etc.
 ```
 
-If a stream cannot be opened with these settings, the device may not support offload playback for the specified audio format.
+If a stream cannot be opened with these settings, the device may not support offload playback for the specified audio format. You can query for offload support using the `AudioManager` APIs in the Android SDK. For example, by checking `AudioDeviceInfo.isOffloadPlaybackSupported(AudioFormat)`.
 
 ### 2. Provide Audio Data
 
@@ -45,7 +45,7 @@ You have two primary ways to send data to the stream: using a data callback or u
 
 #### Option A: Using a Data Callback (Recommended)
 
-Using a data callback is the most efficient way to handle data transfer. `AudioStreamPartialDataCallback` is highly recommended for offload streams because the buffer sizes are very large. This callback allows you to provide data in smaller chunks, which is often more convenient than filling the entire buffer at once.
+Using a data callback is the most efficient way to handle data transfer. `AudioStreamPartialDataCallback` is highly recommended for offload streams because it allows your app to provide a variable amount of data with each callback. For example, if the stream requests 100ms of data but you only have 50ms remaining in your source, you can provide just 50ms. If no callback is set, the callback size defaults to the burst size, which is typically small.
 
 **1. Implement `AudioStreamPartialDataCallback`:**
 
@@ -89,9 +89,13 @@ Alternatively, you can push data to the stream using a blocking `write()`. This 
 
 ```cpp
 void playTrack(oboe::AudioStream *stream, MyDataSource *dataSource) {
-    int64_t timeoutNanos = 100 * 1e6; // 100ms
+    // The timeout should be long enough to handle the amount of data being written.
+    // If you are writing 1 second of audio, the timeout should be at least 1 second.
+    const int32_t sampleRate = stream->getSampleRate();
     
     while (auto audioBuffer = dataSource->getNextBlock()) {
+        // Calculate a timeout based on the number of frames being written.
+        int64_t timeoutNanos = (audioBuffer->numFrames() * 1e9) / sampleRate;
         auto result = stream->write(audioBuffer->data(), audioBuffer->numFrames(), timeoutNanos);
         if (!result) {
             // Handle error
@@ -99,7 +103,7 @@ void playTrack(oboe::AudioStream *stream, MyDataSource *dataSource) {
         }
     }
     
-    // Let the framework know we are done writing data for this track.
+    // This is only needed if you need to know when the track has finished playing.
     stream->setOffloadEndOfStream();
 }
 ```
@@ -149,7 +153,7 @@ result = oboeStream->start();
 
 ## Compressed Audio Offload
 
-In addition to PCM data, Oboe supports offloading compressed audio formats such as AAC. This is sometimes called "passthrough" mode, where the compressed data is sent directly to the hardware for decoding, offering significant power savings.
+In addition to PCM data, Oboe supports offloading compressed audio formats such as AAC. With compressed offload, the encoded data is sent directly to the hardware for decoding, offering significant power savings.
 
 Using compressed offload is very similar to PCM offload, with one key difference: the audio format must be set to a compressed format.
 
@@ -178,13 +182,14 @@ void writeCompressedTrack(oboe::AudioStream *stream, DataSource *dataSource) {
     
     // dataSource should provide raw AAC frames
     while (auto aacFrame = dataSource->getNextFrame()) {
-        auto result = stream->write(aacFrame->data(), aacFrame->sizeInBytes(), timeoutNanos);
+        auto result = stream->write(aacFrame->data(), aacFrame->numFrames(), timeoutNanos);
         if (!result) {
             // Handle error
             break;
         }
     }
     
+    // setOffloadEndOfStream is only needed if apps care when their written data has all played.
     stream->setOffloadEndOfStream();
 }
 ```
@@ -197,10 +202,10 @@ The rest of the process, including using `setOffloadEndOfStream()` and `AudioStr
 
 Oboe provides a few extra functions for fine-tuning offload streams:
 
-*   `setOffloadDelayPadding(int32_t delayInFrames, int32_t paddingInFrames)`: Sets the delay and padding of the decoded audio stream.
-*   `getOffloadDelay()`: Returns the server-side buffer delay in frames.
-*   `getOffloadPadding()`: Returns the number of padding frames at the end of a stream.
-*   `flushFromFrame(FlushFromAccuracy accuracy, int64_t positionInFrames)`: Allows flushing the stream buffer from a specific frame position, useful for seeking.
+*   `setOffloadDelayPadding(int32_t delayInFrames, int32_t paddingInFrames)`: Sets the delay and padding of the decoded audio stream. This is only used for compressed offload to achieve gapless playback.
+*   `getOffloadDelay()`: Returns the server-side buffer delay in frames. Only used for compressed offload.
+*   `getOffloadPadding()`: Returns the number of padding frames at the end of a stream. Only used for compressed offload.
+*   `flushFromFrame(FlushFromAccuracy accuracy, int64_t positionInFrames)`: This function is used to discard buffered data in response to a user action, such as pausing or seeking. It allows you to specify a frame position from which to flush, ensuring that playback can resume smoothly from a new point without playing stale, buffered audio. It is not a substitute for seeking in the data source itself.
 
 ---
 
