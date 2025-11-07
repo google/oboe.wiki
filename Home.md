@@ -16,7 +16,7 @@ The Wiki is for docs that do not belong in the code repository.
 * [Crash during callback after routing](https://github.com/google/oboe/wiki/CrashUAF_ObtainReleaseBuffer)
 * [Using ADPF for High‐Quality Audio Performance](https://github.com/google/oboe/wiki/Using-ADPF-for-High%E2%80%90Quality-Audio-Performance)
 * [Using FullDuplexStream for Synchronized IO](https://github.com/google/oboe/wiki/Using-FullDuplexStream-for-Synchronized-IO)
-* [Using PCM Offload for Power‐Saving Playback](https://github.com/google/oboe/wiki/Using-PCM-Offload-for-Power%E2%80%90Saving-Playback)
+* [Using Offload Playback for Power‐Saving](https://github.com/google/oboe/wiki/Using-Offload-Playback-for-Power%E2%80%90Saving)
 
 ## OboeTester Instructions
 
