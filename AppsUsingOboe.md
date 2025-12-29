@@ -16,11 +16,13 @@ your project name and Play Store URL.
 | BeatScratch [Free](https://play.google.com/store/apps/details?id=com.jonlatane.beatpad.free), [Pro](https://play.google.com/store/apps/details?id=com.jonlatane.beatpad) | 3-instrument MIDI controller, sequencer, and 5-part musical notepad | Jon Latané | Using FluidSynth's Oboe Driver |
 | [Best Piano](https://play.google.com/store/apps/details?id=com.netigen.piano) | Piano tutor app  | Netigen | Stream is opened with 44100 Hz so it will not get an MMAP stream on Pixel |
 | [CSound for Android](https://play.google.com/store/apps/details?id=com.csounds.Csound6) | Audio synthesis app, using CSound framework | Irreducible Productions | [Oboe implementation source code](https://github.com/gogins/csound-extended/blob/develop/CsoundForAndroid/CsoundAndroid/jni/csound_oboe.hpp) |
+| [Digitron Synthesizer](https://play.google.com/store/apps/details?id=com.geka000.digitron) | Virtual analog monophonic synthesizer | SillyDevices | [Basic version](https://play.google.com/store/apps/details?id=com.moodflight.digitron.basic) |
 | [DRC - Polyphonic Synthesizer](https://play.google.com/store/apps/details?id=com.imaginando.drc) | Virtual analog polyphonic synthesizer | Imaginando Lda | |
 | Drum Loops & Metronome [Free](https://play.google.com/store/apps/details?id=com.learntomaster.dlmf), [Pro](https://play.google.com/store/apps/details?id=com.learntomaster.dlmp) | Various drum loops with a metronome | Learn To Master | |
 | [Drum Machine](https://play.google.com/store/apps/details?id=prabin.timsina.drummachine) | Drum pad | Prabin Timsina | |
 | [DrumKnee 3D Drums - Drum Set](https://play.google.com/store/apps/details?id=com.ribeirop.drumknee) | Drum set with additional bass from foot | Paulo R Ribeiro | |
 | [Easy Multipad JM](https://play.google.com/store/apps/details?id=com.macedo.easymultipadjm) | Drum pad with acoustic and electronic sounds | Jeferson Macedo | Based on Oboe DrumThumper |
+| [FAF Noise Therapy](https://play.google.com/store/apps/details?id=com.pragmatsoft.faf) | Speech therapy app | Mamim Developer |  |
 | [Faust](https://github.com/grame-cncm/faust) | DSP language, exports to Android | [Grame](https://www.grame.fr/) | [Oboe implementation source code](https://github.com/grame-cncm/faust/blob/master-dev/architecture/faust/audio/oboe-dsp.h) |
 | [FluidSynth](https://github.com/FluidSynth/fluidsynth) | MIDI synthesizer based on SoundFont 2 | [fluidsynth.org](http://www.fluidsynth.org) | drivers for Oboe and OpenSL ES |
 | [Gap Click](https://play.google.com/store/apps/details?id=com.sunrisingappdev.gapclick) | Drum training metronome with a gap for drummers to practice staying on the beat | Sun Rising Application Development |  |
@@ -44,6 +46,7 @@ your project name and Play Store URL.
 | [Music Speed Changer](https://play.google.com/store/apps/details?id=com.smp.musicspeed) | Play song files while changing the pitch and tempo. | Single Minded Productions |  | 
 | [Musician's Aide](https://play.google.com/store/apps/details?id=com.musiciansAide.app) | Musician's Aide strives to simplify your practice sessions and double your efficiency. | Astar App Foundry |  | 
 | [n-Track Studio](https://play.google.com/store/apps/details?id=com.ntrack.studio.demo) | Mobile audio workstation | n-Track Software | Settings->Select AAudio for input and/or output->OK |
+| [Ocean](https://play.google.com/store/apps/details?id=com.moodflight.digitron.ocean) | Soundscape App | SillyDevices |  |
 | [Padmaster: Music & Beat Maker](https://play.google.com/store/apps/details?id=app.loopad.loopad) | Music and beat maker | LoopersClub | |
 | [Piano Synth](https://play.google.com/store/apps/details?id=com.flexbyte.pianosynth) | Music FM synthesizer | Flexbyte Software | |
 | [Pinoy Piano](https://play.google.com/store/apps/details?id=kheldiente.midien.pinoypiano) | Piano rhythm game. Play and Listen to your favorite Filipino songs. | Michael Diente | |
