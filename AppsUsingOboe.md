@@ -22,7 +22,7 @@ your project name and Play Store URL.
 | [Drum Machine](https://play.google.com/store/apps/details?id=prabin.timsina.drummachine) | Drum pad | Prabin Timsina | |
 | [DrumKnee 3D Drums - Drum Set](https://play.google.com/store/apps/details?id=com.ribeirop.drumknee) | Drum set with additional bass from foot | Paulo R Ribeiro | |
 | [Easy Multipad JM](https://play.google.com/store/apps/details?id=com.macedo.easymultipadjm) | Drum pad with acoustic and electronic sounds | Jeferson Macedo | Based on Oboe DrumThumper |
-| [FAF Noise Therapy](https://play.google.com/store/apps/details?id=com.pragmatsoft.faf) | Speech therapy app | Mamim Developer |  |
+| [FAF Noise Therapy](https://play.google.com/store/apps/details?id=com.pragmatsoft.faf) | Speech therapy app | Mamim Developer | [source code](https://github.com/VadimSemenuk/FAF_Android) |
 | [Faust](https://github.com/grame-cncm/faust) | DSP language, exports to Android | [Grame](https://www.grame.fr/) | [Oboe implementation source code](https://github.com/grame-cncm/faust/blob/master-dev/architecture/faust/audio/oboe-dsp.h) |
 | [FluidSynth](https://github.com/FluidSynth/fluidsynth) | MIDI synthesizer based on SoundFont 2 | [fluidsynth.org](http://www.fluidsynth.org) | drivers for Oboe and OpenSL ES |
 | [Gap Click](https://play.google.com/store/apps/details?id=com.sunrisingappdev.gapclick) | Drum training metronome with a gap for drummers to practice staying on the beat | Sun Rising Application Development |  |
