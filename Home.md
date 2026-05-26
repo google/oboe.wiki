@@ -23,6 +23,7 @@ The Wiki is for docs that do not belong in the code repository.
 * [Tap-to-Tone Latency Measurement](OboeTester_TapToTone)
 * [Multi-channel Output](OboeTester_MultiChannelOutput)
 * [Dynamic CPU Load](OboeTester_DynamicCpuLoad)
+* [Screen Rotation](OboeTester_ScreenRotation)
 
 ## Quirks and Bugs
 
