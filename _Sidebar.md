@@ -17,6 +17,7 @@
   * [Tap-to-Tone Latency Measurement](OboeTester_TapToTone)
   * [Multi-channel Output](OboeTester_MultiChannelOutput)
   * [Dynamic CPU Load](OboeTester_DynamicCpuLoad)
+  * [Screen Rotation](OboeTester_ScreenRotation)
 * Quirks and Bugs
   * [Pixel](DeviceQuirks_Pixel)
   * [Samsung LSI Exynos](DeviceQuirks_SamsungExynos)
