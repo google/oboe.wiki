@@ -8,6 +8,7 @@ your project name and Play Store URL.
 | Name | Description | Publisher | Notes |
 |:--|:--|:--|:--|
 | [4Beats](https://play.google.com/store/apps/details?id=com.fourbeats) | Easy song creation tool | Code sign | 44100 Hz so no MMAP |
+| [AAP (Audio Plugins For Android)](https://androidaudioplugin.org/) | Audio plugin framework for Android | Atsushi Eno | [source code](https://github.com/atsushieno/aap-core), [Google Play](https://play.google.com/store/apps/developer?id=atsushieno) |
 | [Amp Rack Guitar Effects Pedal](https://play.google.com/store/apps/details?id=com.shajikhan.ladspa.amprack) | Audio Effects Processor, Tuner and MP3 Recorder | Acoustix Audio Engineering | |
 | [Audio Evolution Mobile Studio](https://play.google.com/store/apps/details?id=com.extreamsd.aemobile) | Digital Audio Workstation app | eXtream Software Development | Oboe implemented in version 4.9.8.1 |
 | [AudioLab - Audio Editor Recorder & Ringtone Maker](https://play.google.com/store/apps/details?id=com.hitrolab.audioeditor) | THE ONLY AUDIO EDITOR APP YOU WILL EVER NEED | HitroLab | Using Oboe in AudioLab Karaoke offline feature to record audio with the lowest latency |
@@ -16,6 +17,7 @@ your project name and Play Store URL.
 | BeatScratch [Free](https://play.google.com/store/apps/details?id=com.jonlatane.beatpad.free), [Pro](https://play.google.com/store/apps/details?id=com.jonlatane.beatpad) | 3-instrument MIDI controller, sequencer, and 5-part musical notepad | Jon Latané | Using FluidSynth's Oboe Driver |
 | [Best Piano](https://play.google.com/store/apps/details?id=com.netigen.piano) | Piano tutor app  | Netigen | Stream is opened with 44100 Hz so it will not get an MMAP stream on Pixel |
 | [CSound for Android](https://play.google.com/store/apps/details?id=com.csounds.Csound6) | Audio synthesis app, using CSound framework | Irreducible Productions | [Oboe implementation source code](https://github.com/gogins/csound-extended/blob/develop/CsoundForAndroid/CsoundAndroid/jni/csound_oboe.hpp) |
+| Cubasis 3 [Full](https://play.google.com/store/apps/details?id=com.steinberg.cubasis3), [LE](https://play.google.com/store/apps/details?id=com.steinberg.cubasisle3) | Digital Audio Workstation (DAW) | Steinberg Media Technologies GmbH | Oboe 1.10.0 as of Cubasis 3.8.6 |
 | [Digitron Synthesizer](https://play.google.com/store/apps/details?id=com.geka000.digitron) | Virtual analog monophonic synthesizer | SillyDevices | [Basic version](https://play.google.com/store/apps/details?id=com.moodflight.digitron.basic) |
 | [DRC - Polyphonic Synthesizer](https://play.google.com/store/apps/details?id=com.imaginando.drc) | Virtual analog polyphonic synthesizer | Imaginando Lda | |
 | Drum Loops & Metronome [Free](https://play.google.com/store/apps/details?id=com.learntomaster.dlmf), [Pro](https://play.google.com/store/apps/details?id=com.learntomaster.dlmp) | Various drum loops with a metronome | Learn To Master | |
@@ -28,6 +30,7 @@ your project name and Play Store URL.
 | [Gap Click](https://play.google.com/store/apps/details?id=com.sunrisingappdev.gapclick) | Drum training metronome with a gap for drummers to practice staying on the beat | Sun Rising Application Development |  |
 | [Grainstorm](https://play.google.com/store/apps/details?id=me.rocks.grainstorm) | Granular synthesizer app | The Secret Laboratory | |
 | [G-Stomper apps](https://play.google.com/store/apps/dev?id=5328431729845821824) | Mobile music production software | planet-h.com | Uses AAudio if you enable it in Settings (Setup->AUD->Audio System->AAudio). |
+| [Haura](https://play.google.com/store/apps/details?id=com.bitsparkle.haurapro) | Suzuki Omnichord-like digital autoharp | Bitsparkle | |
 | [hXarp](https://play.google.com/store/apps/details?id=com.gaerner.hxarp) | Touchscreen musical instrument with pitch bends and vibratos | Felix Gärner | | 
 | [JUCE](https://juce.com/) | Middleware framework | [ROLI](https://www.roli.com) | Oboe support enabled as experimental feature in Projucer |
 | [ktnes](https://github.com/felipecsl/ktnes) | A NES emulator implemented in Kotlin using multiplatform support and Kotlin/Native. | Felipe Lima | |
@@ -59,6 +62,7 @@ your project name and Play Store URL.
 | [Sound Amplifier](https://play.google.com/store/apps/details?id=com.google.android.accessibility.soundamplifier) | Hearing assistant | Google | Enable through Settings > Accessability |
 | [SoundCloud](https://play.google.com/store/apps/details?id=com.soundcloud.android) | Music streaming app | SoundCloud | They [wrote an article](https://developers.soundcloud.com/blog/soundcloud-is-playing-the-oboe) about the integration |
 | [Shruti Carnatic Tuner](https://play.google.com/store/apps/details?id=org.kuyil.shruti) | Shruti helps to tune your instruments or voice to accurate Carnatic swarams. | Kuyil |  |
+| [UAPMD](https://github.com/atsushieno/uapmd) | Cross-platform audio plugin host and sequencer | Atsushi Eno | Uses AAP and Oboe audio backend |
 | [UOSO](https://play.google.com/store/apps/details?id=com.gsstudio.uoso) | UOSO is a training app for musicians with a ear training track, a practice track, and a metronome | GS-Studio |  |
 | Volcano Mobile apps | MIDI synthesizer apps: [FluidSynth](https://play.google.com/store/apps/details?id=net.volcanomobile.fluidsynthmidi), [OPL3 MIDI Synth FM](https://play.google.com/store/apps/details?id=net.volcanomobile.opl3midisynth), [MIDI Sequencer](https://play.google.com/store/apps/details?id=net.volcanomobile.midisequencer) | Volcano Mobile |  MIDI Sequencer app is very handy for testing. |
 
